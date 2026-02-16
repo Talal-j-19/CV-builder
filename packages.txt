@@ -1,0 +1,42 @@
+LaTeX Packages for Modern CV Design
+1. ARCHITECTURE & LAYOUT
+
+geometry: Controls page margins, paper size, and text area. Use [margin=0cm] if you want background colors to touch the page edges.
+
+titlesec: Customizes section headers. Allows for horizontal lines under titles and specific font styling for "Experience" or "Education."
+
+multicol: Enables multiple columns within a single page, which is useful for listing skills or awards in a space-saving way.
+
+enumitem: Offers total control over bulleted lists. Essential for reducing the vertical space between job responsibilities.
+
+parskip: Manages the spacing between paragraphs without requiring manual breaks.
+
+2. GRAPHICS & GEOMETRY
+
+tikz: The "powerhouse" package. Used to draw geometric shapes (sidebars, circles for photos) and coordinate-based graphics like skill progress bars.
+
+xcolor: Provides advanced color management. Allows you to define custom HEX or RGB colors to match your personal brand.
+
+tcolorbox: Simplifies the creation of colored, framed, or rounded boxes. Great for highlighting a "Summary" or "Contact" section.
+
+graphicx: The standard package for inserting external images, such as a professional headshot.
+
+transparent: Used in conjunction with TikZ to create subtle background watermarks or faded geometric patterns.
+
+3. TYPOGRAPHY & ICONS
+
+fontawesome5: Grants access to thousands of high-quality vector icons (LinkedIn, GitHub, Phone, Email).
+
+fontspec: (Requires XeLaTeX/LuaLaTeX) Allows you to use any .ttf or .otf font installed on your system (e.g., Roboto, Open Sans).
+
+microtype: Automatically improves the "grey value" of the page by making tiny adjustments to character spacing, making long text blocks easier to read.
+
+anyfontsize: Allows you to set text to any specific point size (e.g., 24.5pt) rather than being stuck with standard LaTeX sizes.
+
+4. INTERACTIVITY & LOGIC
+
+hyperref: Turns URLs and email addresses into clickable links. It can also generate a clickable table of contents for long CVs.
+
+etoolbox: A "logic" package. Useful for advanced users who want to create "If/Else" statements (e.g., "If I am applying for a tech job, show my Python skills; else, show my Management skills").
+
+biblatex: If you are an academic, this is the gold standard for managing and formatting publication lists and citations.
